@@ -24,11 +24,18 @@ if player == computer:
 
 else:
  if player ==1 and computer ==2:
-    print("you  won!")
+    print("you  lose!")
+ elif player == 2 and computer == 1:
+        print("You Won!")
+ 
+    
 
  elif  player == 1 and computer == 3:
 
         print("you won!")
+ elif player == 3 and computer == 1:
+        print("you lose!")
+        
 
  elif  player == 2 and computer == 1:
      print("You Won!")
@@ -37,11 +44,11 @@ else:
      print("you lose")
  
  elif  player == 3  and computer == 2:
-  print("you lose")
+  print("you won!")
 
  elif   player == 3 and computer == 1:
 
-    print("You won!")
+    print("You lose!")
 
  else:
   print("Invalid choice! Try again.")
